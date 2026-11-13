@@ -1,0 +1,6 @@
+{
+  "name": "Harbor & Pine",
+  "description": "Nigerian home-office furniture and workspace accessories retailer offering desks, ergonomic chairs, cable organisers, desk lamps, laptop stands, and desk mats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

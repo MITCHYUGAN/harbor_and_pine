@@ -55,6 +55,7 @@ export default function RootLayout({
       <body className="min-h-screen bg-[#F7F5F0] text-[#1E201D] antialiased selection:bg-[#1F3A2E] selection:text-[#F7F5F0]">
         {children}
       </body>
+      <script async src="https://informly.app/widget/informly-chat-widget.js" data-informly-widget-key="wgt_DcUqFJ3DD5t08egvuvZUz5xb1BgQUCWB"></script>
     </html>
   );
 }
